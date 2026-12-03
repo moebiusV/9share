@@ -36,3 +36,9 @@ deb: dist
 	@ls debbuild/*.deb
 
 .PHONY: deb
+
+# regenerate the parser of 9share.conf from its grammar (needs hbnf, which the build does not):
+#     make regen-parsers HBNF=/path/to/hbnf HBNF_TEMPLATES=/path/to/hbnf/templates
+regen-parsers:
+	HBNF='$(HBNF)' HBNF_TEMPLATES='$(HBNF_TEMPLATES)' '$(srcdir)/tools/regen-conf.sh'
+.PHONY: regen-parsers

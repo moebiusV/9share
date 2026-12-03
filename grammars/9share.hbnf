@@ -2,7 +2,11 @@
 ;
 ; This is the source of src/9share_conf.c, which was generated from it by the hbnf parser
 ; generator meta compiler (https://github.com/moebiusV/hbnf).  The package does not need hbnf to be
-; built: the generated file is committed.  To regenerate it see HACKING; in short, the grammar is
+; built: the generated file is committed.  Regenerate it with
+;
+;     make regen-parsers HBNF=/path/to/hbnf HBNF_TEMPLATES=/path/to/hbnf/templates
+;
+; (HACKING says more); in short, the grammar is
 ; self-contained (it includes no other file):
 ;
 ;     hbnf grammars/9share.hbnf --backend=c > 9share_conf.c

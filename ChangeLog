@@ -1,5 +1,10 @@
 2026-12-02  David Walther
 
+	* Makefile.am: make regen-parsers (runs tools/regen-conf.sh).  HACKING, grammars/9share.hbnf, the header that
+	tools/regen-conf.sh writes (src/9share_conf.c): name it.
+
+2026-12-02  David Walther
+
 	* COPYING, README, configure.ac, docs/index.md, debian/copyright: the licence is ISC (was GPL-2.0-or-later).
 	* daud/src/liblink/*: a notice in each file: 9share's own code, ISC.  daud/COPYING is unchanged.
 
