@@ -1,3 +1,4 @@
+/* Part of 9share, not of diod.  Copyright (c) 2026 David Walther.  ISC licence, see COPYING at the top of 9share. */
 /* crypto.c -- SHA-256 (FIPS 180-4), HMAC (RFC 2104), PBKDF2 (RFC 8018) and base64 (RFC 4648), for SCRAM-SHA-256. */
 #include "crypto.h"
 #include <string.h>

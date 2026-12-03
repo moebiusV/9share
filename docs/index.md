@@ -7,7 +7,7 @@ description: Share directories between machines over 9P, through ssh. One comman
 
 **Share directories between machines over 9P, through ssh.** 9share makes a directory on one machine appear at a mount point on another. The machine with the files dials out, so the other needs **no open port** and no server to configure, and a connection that drops is picked up again where it stopped. Install the same package on both machines; nothing happens on a machine until something is configured on it.
 
-[![License: GPL v2+](https://img.shields.io/badge/license-GPL--2.0--or--later-blue.svg)](https://github.com/moebiusV/9share/blob/main/COPYING)
+[![License: ISC](https://img.shields.io/badge/license-ISC-blue.svg)](https://github.com/moebiusV/9share/blob/main/COPYING)
 ![Linux](https://img.shields.io/badge/Debian%20%7C%20Ubuntu%20%7C%20WSL2-orange)
 
 ## Fast path
@@ -101,4 +101,4 @@ The export is the directory you name, served with your rights: export only what 
 
 ## License
 
-9share is GPL-2.0-or-later. daud is diod's: GPL-2, with the 9P library (libnpfs) under an MIT-like licence; see `COPYING` and `daud/COPYING`.
+9share is under the ISC licence, and so is `daud/src/liblink` (the resumable link and its SCRAM-SHA-256, 9share's own code, which the 9share program links). daud is diod's: GPL-2, with the 9P library (libnpfs) under an MIT-like licence; 9share runs it as a separate program. See `COPYING` and `daud/COPYING`.

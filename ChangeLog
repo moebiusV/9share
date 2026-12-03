@@ -1,3 +1,8 @@
+2026-12-02  David Walther
+
+	* COPYING, README, configure.ac, docs/index.md, debian/copyright: the licence is ISC (was GPL-2.0-or-later).
+	* daud/src/liblink/*: a notice in each file: 9share's own code, ISC.  daud/COPYING is unchanged.
+
 2026-11-28  David Walther
 
 	* src/serve.c, boot.c, util.c, cmds.c, main.c: `9share reload` and SIGHUP.  serve and the daemon read their configuration at start, on SIGHUP and

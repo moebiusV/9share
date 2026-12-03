@@ -1,3 +1,4 @@
+/* Part of 9share, not of diod.  Copyright (c) 2026 David Walther.  ISC licence, see COPYING at the top of 9share. */
 /* crypto.h -- the little that SCRAM-SHA-256 needs: SHA-256, HMAC, PBKDF2 and base64 (checked against the published vectors in
  * tests/test_scram.c).  Not for general use. */
 #ifndef LK_CRYPTO_H

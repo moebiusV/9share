@@ -89,4 +89,5 @@ have changed them (not writable by group or others, in a directory likewise); a 
 refused, and so are the commands that would edit it.
 
 See INSTALL, HACKING, 9share(8), 9share-setup(1), 9share.conf(5), daud(8).
-License: GPL-2.0-or-later for 9share; daud is diod's licence (GPL-2, with libnpfs MIT-like), see COPYING and daud/COPYING.
+License: ISC for 9share (COPYING), including daud/src/liblink, which is 9share's own code and which the 9share program links.  daud
+itself is diod's licence (GPL-2, with libnpfs MIT-like, see daud/COPYING); 9share runs it as a separate program.

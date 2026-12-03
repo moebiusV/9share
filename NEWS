@@ -1,6 +1,8 @@
 9share NEWS -- history of user-visible changes
 
 * Unreleased (after 0.1.0; the version number is not yet chosen)
+  The licence is now ISC (COPYING; it was GPL-2.0-or-later), for 9share and for daud/src/liblink, its own code inside daud.  daud
+  stays GPL-2, diod's licence (daud/COPYING).
   9share reload: the configuration is read at start and when asked (SIGHUP; the commands that edit it ask for it), no longer looked at
   every second or half second.  As a user it re-reads the exports and imports, with sudo the mounts; nothing is taken down.  systemd
   ExecReload and the init script's reload do the same.  The root daemon looks for users with a configuration file every ten seconds.

@@ -1,4 +1,4 @@
-dnl configure.ac -- 9share.  Copyright (c) 2026 David Walther.  GPL-2.0-or-later.
+dnl configure.ac -- 9share.  Copyright (c) 2026 David Walther.  ISC licence (COPYING).
 AC_PREREQ([2.69])
 AC_INIT([9share],[0.1.0])
 AC_CONFIG_SRCDIR([src/main.c])

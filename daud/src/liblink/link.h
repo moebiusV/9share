@@ -1,3 +1,4 @@
+/* Part of 9share, not of diod.  Copyright (c) 2026 David Walther.  ISC licence, see COPYING at the top of 9share. */
 /* link.h -- the resumable link: one 9P connection carried over a series of carriers (an ssh session, a socket) that may break.
  *
  * Both ends keep, per direction, a count of the bytes of the session sent and a buffer of those the other end has not yet

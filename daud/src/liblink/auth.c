@@ -1,3 +1,4 @@
+/* Part of 9share, not of diod.  Copyright (c) 2026 David Walther.  ISC licence, see COPYING at the top of 9share. */
 /* auth.c -- SCRAM-SHA-256 for the link's handshake; see auth.h.
  *
  *   client-first   n,,n=USER,r=CNONCE

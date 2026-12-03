@@ -1,3 +1,4 @@
+/* Part of 9share, not of diod.  Copyright (c) 2026 David Walther.  ISC licence, see COPYING at the top of 9share. */
 /* link.c -- the resumable link engine; see link.h.
  *
  * A carrier carries frames: type:u8 length:u32 payload.  Integers are little-endian.

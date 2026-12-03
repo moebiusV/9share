@@ -1,3 +1,4 @@
+/* Part of 9share, not of diod.  Copyright (c) 2026 David Walther.  ISC licence, see COPYING at the top of 9share. */
 /* auth.h -- the SASL step of the link's handshake: SCRAM-SHA-256 (RFC 5802, RFC 7677) with the secret as the password, no
  * channel binding, and the server proves itself to the client as well (so each end knows the other has the secret).  EXTERNAL
  * needs no steps: the carrier is trusted.  The messages go in AUTH frames. */
